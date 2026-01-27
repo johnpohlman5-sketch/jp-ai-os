@@ -1,3 +1,5 @@
+import { Analytics } from '@vercel/analytics/next';
+
 export const metadata = {
   title: "JP AI OS",
   description: "Self-adapting AI OS for writing, building, and deals",
@@ -10,6 +12,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body style={{ margin: 0, background: "#0b0b0b", color: "white" }}>
         {children}
+        <Analytics />
       </body>
     </html>
   );
