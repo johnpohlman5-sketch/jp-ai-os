@@ -1,5 +1,4 @@
-
-  {
+{
   "name": "jp-ai-os",
   "private": true,
   "version": "0.1.0",
@@ -11,7 +10,8 @@
   "dependencies": {
     "next": "14.2.5",
     "react": "18.2.0",
-    "react-dom": "18.2.0"
+    "react-dom": "18.2.0",
+    "next-pwa": "^6.0.0"
   },
   "devDependencies": {
     "typescript": "^5.0.0",
